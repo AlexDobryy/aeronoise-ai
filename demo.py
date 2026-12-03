@@ -54,7 +54,9 @@ def analyze_audio(path):
         if label in AIRCRAFT_LABELS
     ]
     if len(aircraft_ids) != len(AIRCRAFT_LABELS):
-        raise ValueError("В конфигурации модели отсутствуют авиационные классы.")
+        raise ValueError(
+            "В конфигурации модели отсутствуют авиационные классы."
+        )
 
     windows = []
     with sf.SoundFile(path) as audio:
