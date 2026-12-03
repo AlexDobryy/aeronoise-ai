@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local dataset archives and extracted audio
+/data/
+.DS_Store
