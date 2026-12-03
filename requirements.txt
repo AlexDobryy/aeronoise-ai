@@ -1,0 +1,13 @@
+torch
+torchaudio
+transformers==4.56.2
+numpy
+soundfile
+librosa
+pandas
+matplotlib
+scikit-learn
+tqdm
+ipywidgets
+ipykernel
+jupyter
